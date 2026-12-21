@@ -1,0 +1,14 @@
+.git
+.venv
+.uv-cache
+.python
+__pycache__
+.pytest_cache
+.env
+artifacts
+node_modules
+frontend/node_modules
+frontend/dist
+frontend/test-results
+frontend/playwright-report
+.yarn-cache
